@@ -15,7 +15,7 @@ include = [
 
 [project]
 name = "GeoCanon"
-version = "1.0.0"
+version = "1.1.0"
 description = "Jurisdictions, dial codes, flags, ISO codes, timezones, holidays, languages, currencies, and address formats for Django, in one package."
 readme = "README.md"
 requires-python = ">=3.10"

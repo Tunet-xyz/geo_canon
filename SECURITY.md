@@ -4,12 +4,12 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.0.x   | :white_check_mark: |
-| < 1.0   | :x:                |
+| 1.1.x   | :white_check_mark: |
+| < 1.1   | :x:                |
 
-Security fixes ship as new 1.0.x releases on
-[PyPI](https://pypi.org/project/GeoCanon/). GeoCanon 1.x is not yet published there;
-PyPI still serves 0.1.0, which is not supported.
+Security fixes target the 1.1.x line. Check the
+[PyPI release history](https://pypi.org/project/GeoCanon/#history) for available
+versions and the [changelog](CHANGELOG.md) for upgrade instructions.
 
 ## Reporting a vulnerability
 

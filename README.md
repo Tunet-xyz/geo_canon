@@ -37,19 +37,17 @@ ship internationally from your first deploy.
   translations apply.
 - **Typed:** type hints throughout and a PEP 561 `py.typed` marker.
 
-## Version 1.0
+## Version 1.1
 
 The documented Python helpers, configuration, Django integration, and local MCP
 entry point form the stable 1.x API. GeoCanon supports Python 3.10–3.13 and
 Django 4.2–6.x (`Django<7`); use an upstream-supported Django release.
 
-GeoCanon 1.x is not on PyPI yet; PyPI still serves 0.1.0. The `v1.0.0` tag
-predates the fixes listed under Unreleased in the changelog, so until the next
-release is published, install from `main`:
-
-```bash
-pip install "GeoCanon @ git+https://github.com/Tunet-xyz/geo_canon@main"
-```
+Version 1.1 includes the data corrections since the unpublished `v1.0.0` tag.
+Review [withdrawn currencies](docs/currencies.md#withdrawn-currencies) before
+upgrading Django fields that use the bundled currency choices. Existing values
+may need a migration. Check [PyPI](https://pypi.org/project/GeoCanon/) for
+available versions.
 
 Upgrading from 0.1.0, the only earlier release on PyPI, keeps its public names
 and adds the `phones`, `locale`, and `validation` extras. Some data and checks
